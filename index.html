@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; script-src 'unsafe-inline'; worker-src 'self'; img-src data: https://media.jao.life; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="A daily countdown to midnight. Shows the hours, minutes and seconds left today. No cookies, no tracking, works offline.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Midnight</title>
+  <link rel="canonical" href="https://midnight.jao.life/">
+  <link rel="icon" type="image/svg+xml" href="https://media.jao.life/midnight/favicon.svg">
+  <link rel="stylesheet" href="https://css.jao.life/kernel.css">
+</head>
+<body class="page-midnight">
+  <main class="countdown" aria-label="Countdown to midnight">
+    <header class="topbar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+        </svg>
+        <h1>Midnight</h1>
+      </div>
+      <span class="badge">Resets daily</span>
+    </header>
+
+    <div class="clock" role="timer" aria-label="Time left until midnight">
+      <div class="unit">
+        <span class="number" id="hours">00</span>
+        <span class="label">Hours</span>
+      </div>
+      <span class="colon" aria-hidden="true">:</span>
+      <div class="unit">
+        <span class="number" id="minutes">00</span>
+        <span class="label">Minutes</span>
+      </div>
+      <span class="colon" aria-hidden="true">:</span>
+      <div class="unit">
+        <span class="number" id="seconds">00</span>
+        <span class="label">Seconds</span>
+      </div>
+    </div>
+
+    <p class="note">Hours, minutes and seconds left until midnight on this device. No cookies. No tracking. Works offline.</p>
+    <noscript><p class="note">JavaScript is off. This countdown needs JavaScript to work.</p></noscript>
+  </main>
+
+  <footer class="privacy-foot"><a href="https://privacy.jao.life/">Privacy policy</a></footer>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const hoursEl = document.getElementById("hours");
+      const minutesEl = document.getElementById("minutes");
+      const secondsEl = document.getElementById("seconds");
+
+      function pad(value) {
+        return value < 10 ? "0" + value : String(value);
+      }
+
+      // The next local midnight after now. A day can be 23 or 25 hours long
+      // when the clocks change, and this follows the device clock.
+      function nextMidnight(now) {
+        return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0);
+      }
+
+      let next = nextMidnight(new Date());
+
+      function render() {
+        const now = new Date();
+        if (now >= next) next = nextMidnight(now);
+        // Round up, so the last second shows 1 until it is over.
+        const total = Math.max(0, Math.ceil((next - now) / 1000));
+        const hours = Math.floor(total / 3600);
+        const minutes = Math.floor((total % 3600) / 60);
+        const seconds = total % 60;
+
+        hoursEl.textContent = pad(hours);
+        minutesEl.textContent = pad(minutes);
+        secondsEl.textContent = pad(seconds);
+      }
+
+      // Start each tick just after the second changes, so the countdown stays
+      // in step with the device clock. A late tick after a sleeping device
+      // wakes simply shows the right time on the next render.
+      function tick() {
+        render();
+        window.setTimeout(tick, 1000 - (Date.now() % 1000) + 10);
+      }
+
+      tick();
+    })();
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
