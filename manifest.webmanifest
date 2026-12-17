@@ -20,5 +20,21 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "https://media.jao.life/midnight/screenshot-phone.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The Midnight countdown on a phone"
+    },
+    {
+      "src": "https://media.jao.life/midnight/screenshot-wide.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "The Midnight countdown on a desktop screen"
+    }
   ]
 }

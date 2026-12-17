@@ -8,7 +8,7 @@ Three files: `index.html`, `sw.js` and `manifest.webmanifest`. The countdown scr
 
 The page shows the hours, minutes and seconds left until midnight on the visitor's device, in the device's own time zone. On days when the clocks change, it follows the device clock, so it can show 23 or 25 hours. It updates every second and resets at midnight for the next day. It follows the light or dark setting of the device and scales from smartwatch screens to TVs.
 
-A web manifest lets a visitor add the countdown to a phone home screen and open it full screen.
+A web manifest lets a visitor add the countdown to a phone home screen and open it full screen, with a preview of the countdown in the install prompt.
 
 ## Share card
 
@@ -20,7 +20,7 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the image that
 
 - `index.html` — the countdown page.
 - `sw.js` — keeps the page and its shared stylesheet for offline use. The cache is named `midnight-page-v3`; change that name when the page changes in a way the old copy must not keep.
-- `manifest.webmanifest` — the name, colours and app icons used when the page is added to a home screen.
+- `manifest.webmanifest` — the name, colours, app icons and screenshots used when the page is added to a home screen.
 - `CNAME` — the subdomain name for GitHub Pages.
 
 The sites have no build step and no npm.

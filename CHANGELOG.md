@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 23:42 UTC
+
+- Add phone and desktop screenshots to the web manifest, so the install prompt shows a preview of the countdown.
+
 ### 23:24 UTC
 
 - Add a web manifest and app icons, so the countdown can be added to a phone home screen and open full screen.
