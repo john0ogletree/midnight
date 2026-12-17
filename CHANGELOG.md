@@ -4,6 +4,14 @@ Notable changes to midnight.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 23:24 UTC
+
+- Add a web manifest and app icons, so the countdown can be added to a phone home screen and open full screen.
+- Allow the manifest in the content security policy and set the browser bar colour for light and dark mode.
+- Add a jao.life link to the footer.
+- Note how the countdown follows the device clock on clock-change days in the README.
+- Bump the page cache to v3.
+
 ### 23:10 UTC
 
 - Show a share card from `media.jao.life/midnight/og.png` when the page is shared.

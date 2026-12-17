@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; script-src 'unsafe-inline'; worker-src 'self'; img-src data: https://media.jao.life; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; script-src 'unsafe-inline'; worker-src 'self'; manifest-src 'self'; img-src data: https://media.jao.life; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#050816" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef2fb" media="(prefers-color-scheme: light)">
   <meta name="description" content="A daily countdown to midnight. Shows the hours, minutes and seconds left today. No cookies, no tracking, works offline.">
   <meta name="robots" content="noindex, nofollow">
   <title>Midnight</title>
@@ -24,6 +26,8 @@
   <meta name="twitter:title" content="Midnight">
   <meta name="twitter:description" content="A daily countdown to midnight. Shows the hours, minutes and seconds left today. No cookies, no tracking, works offline.">
   <meta name="twitter:image" content="https://media.jao.life/midnight/og.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="https://media.jao.life/midnight/apple-touch-icon.png">
   <link rel="icon" type="image/svg+xml" href="https://media.jao.life/midnight/favicon.svg">
   <link rel="stylesheet" href="https://css.jao.life/kernel.css">
 </head>
@@ -60,7 +64,7 @@
     <noscript><p class="note">JavaScript is off. This countdown needs JavaScript to work.</p></noscript>
   </main>
 
-  <footer class="privacy-foot"><a href="https://privacy.jao.life/">Privacy policy</a></footer>
+  <footer class="privacy-foot"><a href="https://jao.life/">jao.life</a> · <a href="https://privacy.jao.life/">Privacy policy</a></footer>
 
   <script>
     (() => {
