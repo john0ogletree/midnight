@@ -1,7 +1,7 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v3';
+const CACHE = 'midnight-page-v4';
 const CSS = 'https://css.jao.life/kernel.css';
 const FILES = ['./', './index.html'];
 

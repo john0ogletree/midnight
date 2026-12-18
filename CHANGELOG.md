@@ -4,6 +4,13 @@ Notable changes to midnight.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-18
 
+### 00:29 UTC
+
+- Remove the noindex tag, so search engines can list the countdown.
+- Allow the page to fetch its own files in the content security policy.
+- Set a 12px floor on the small text, so the badge, labels, note and footer stay legible on phones.
+- Bump the page cache to v4.
+
 ### 00:05 UTC
 
 - The countdown panel and its parts now scale with the screen at every size.
