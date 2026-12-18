@@ -2,6 +2,12 @@
 
 Notable changes to midnight.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-18
+
+### 00:05 UTC
+
+- The countdown panel and its parts now scale with the screen at every size.
+
 ## 2026-12-17
 
 ### 23:42 UTC
