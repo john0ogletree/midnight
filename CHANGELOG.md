@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-18
 
+### 01:04 UTC
+
+- Match the home screen and Apple touch icons to the new black J mark favicon.
+
 ### 00:29 UTC
 
 - Remove the noindex tag, so search engines can list the countdown.
