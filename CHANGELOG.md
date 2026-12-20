@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-19
 
+### 23:05 ET
+
+- Share more duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `midnight-page-v9`.
+
 ### 22:08 ET
 
 - Share duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `midnight-page-v8`.
