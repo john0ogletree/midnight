@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-19
 
+### 22:08 ET
+
+- Share duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `midnight-page-v8`.
+
 ### 21:49 ET
 
 - Go back to one global utility-first stylesheet. Remove the local `page.css` file, put the Midnight page styles in `css.jao.life/kernel.css` as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to `midnight-page-v7`.
