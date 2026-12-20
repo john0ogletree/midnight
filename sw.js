@@ -1,10 +1,9 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v6';
+const CACHE = 'midnight-page-v7';
 const CSS = 'https://css.jao.life/kernel.css';
-const PAGE = new URL('./page.css', self.location.href).href;
-const FILES = ['./', './index.html', './page.css'];
+const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -35,7 +34,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
-  } else if (request.url === CSS || request.url === PAGE) {
+  } else if (request.url === CSS) {
     event.respondWith(style(request));
   }
 });
@@ -59,7 +58,7 @@ async function page(request) {
   }
 }
 
-// The network first for both stylesheets too. The stored copy answers when
+// The network first for the shared stylesheet too. The stored copy answers when
 // there is no network.
 async function style(request) {
   const cache = await caches.open(CACHE);

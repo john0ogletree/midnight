@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-19
 
+### 21:49 ET
+
+- Go back to one global utility-first stylesheet. Remove the local `page.css` file, put the Midnight page styles in `css.jao.life/kernel.css` as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to `midnight-page-v7`.
+
 ### 20:47 ET
 
 - Move the Midnight page styles (`.page-midnight`) into a local `page.css` file loaded after `kernel.css`. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to `midnight-page-v6`. The page looks the same.
