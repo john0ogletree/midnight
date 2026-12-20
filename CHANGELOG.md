@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-19
 
+### 23:48 ET
+
+- Use colon responsive class names on the countdown page, such as `compact:p-4rem`, `compact:text-15vmin` and `print:hidden`. The page looks the same. Bump the cache to `midnight-page-v10`.
+
 ### 23:05 ET
 
 - Share more duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `midnight-page-v9`.
