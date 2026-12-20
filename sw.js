@@ -1,9 +1,10 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v5';
+const CACHE = 'midnight-page-v6';
 const CSS = 'https://css.jao.life/kernel.css';
-const FILES = ['./', './index.html'];
+const PAGE = new URL('./page.css', self.location.href).href;
+const FILES = ['./', './index.html', './page.css'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -34,7 +35,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
-  } else if (request.url === CSS) {
+  } else if (request.url === CSS || request.url === PAGE) {
     event.respondWith(style(request));
   }
 });
@@ -58,16 +59,16 @@ async function page(request) {
   }
 }
 
-// The network first for the shared stylesheet too. The stored copy answers
-// when there is no network.
+// The network first for both stylesheets too. The stored copy answers when
+// there is no network.
 async function style(request) {
   const cache = await caches.open(CACHE);
   try {
     const fresh = await fetch(request, { cache: 'no-cache' });
-    if (fresh.ok || fresh.type === 'opaque') await cache.put(CSS, fresh.clone());
+    if (fresh.ok || fresh.type === 'opaque') await cache.put(request.url, fresh.clone());
     return fresh;
   } catch (error) {
-    const kept = await cache.match(CSS, { ignoreVary: true });
+    const kept = await cache.match(request.url, { ignoreVary: true });
     if (kept) return kept;
     throw error;
   }

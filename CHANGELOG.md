@@ -2,6 +2,12 @@
 
 Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-19
+
+### 20:47 ET
+
+- Move the Midnight page styles (`.page-midnight`) into a local `page.css` file loaded after `kernel.css`. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to `midnight-page-v6`. The page looks the same.
+
 ## 2026-12-18
 
 ### 11:49 ET
