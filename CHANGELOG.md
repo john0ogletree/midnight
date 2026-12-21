@@ -2,6 +2,16 @@
 
 Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-20
+
+### 22:05 ET
+
+- Load the shared helper script `https://css.jao.life/site.js` in the page head and allow `https://css.jao.life` in the content security policy. It adds the Auto, Light and Dark theme switch to the footer and handles the new Share this page button (the phone Share menu when there is one, otherwise it copies the page link).
+- Replace the footer with the shared `.site-foot` block: an About this site note, the Updated date, the Share this page button and links to jao.life, Updates and the privacy policy. The footer still hides on compact and short screens and in print.
+- Add `404.html`, the shared not-found page.
+- Keep `https://css.jao.life/site.js` in the service worker cache beside the shared stylesheet, and bump the page cache to `midnight-page-v11`.
+- Update the README: the theme choice is saved in this browser only, in local storage under `jao-theme`.
+
 ## 2026-12-19
 
 ### 23:48 ET

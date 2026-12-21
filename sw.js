@@ -1,20 +1,24 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v10';
+const CACHE = 'midnight-page-v11';
 const CSS = 'https://css.jao.life/kernel.css';
+const SITE = 'https://css.jao.life/site.js';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(FILES);
-    // Keep the shared stylesheet too, so the page keeps its look offline.
-    // An opaque answer is enough; a failure here does not stop the page cache.
-    try {
-      const style = await fetch(CSS, { mode: 'no-cors', cache: 'no-cache' });
-      if (style.ok || style.type === 'opaque') await cache.put(CSS, style);
-    } catch (error) {}
+    // Keep the shared stylesheet and the shared helper script too, so the
+    // page keeps its look and theme switch offline. An opaque answer is
+    // enough; a failure here does not stop the page cache.
+    for (const url of [CSS, SITE]) {
+      try {
+        const file = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
+        if (file.ok || file.type === 'opaque') await cache.put(url, file);
+      } catch (error) {}
+    }
     await self.skipWaiting();
   })());
 });
@@ -34,7 +38,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
-  } else if (request.url === CSS) {
+  } else if (request.url === CSS || request.url === SITE) {
     event.respondWith(style(request));
   }
 });
@@ -58,8 +62,8 @@ async function page(request) {
   }
 }
 
-// The network first for the shared stylesheet too. The stored copy answers when
-// there is no network.
+// The network first for the shared stylesheet and helper script too. The
+// stored copy answers when there is no network.
 async function style(request) {
   const cache = await caches.open(CACHE);
   try {

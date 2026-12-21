@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; script-src 'unsafe-inline'; worker-src 'self'; manifest-src 'self'; img-src data: https://media.jao.life; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; script-src 'unsafe-inline' https://css.jao.life; worker-src 'self'; manifest-src 'self'; img-src data: https://media.jao.life; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#050816" media="(prefers-color-scheme: dark)">
@@ -30,6 +30,7 @@
   <link rel="icon" href="https://media.jao.life/midnight/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="https://media.jao.life/midnight/favicon.svg" sizes="any">
   <link rel="stylesheet" href="https://css.jao.life/kernel.css">
+  <script src="https://css.jao.life/site.js"></script>
 </head>
 <body class="page-midnight m-0 min-h-100vh min-h-1 flex flex-col items-center justify-center gap-1-50vmin pt-max-5rem-env-safe-area-inset-top pr-max-5rem-env-safe-area-inset-right pb-max-5rem-env-safe-area-inset-botto-995e pl-max-5rem-env-safe-area-inset-left bg-radial-gradient-circle-at-12pct-10-9be6 text-text font-system-ui-apple-system-blinkmacsys-774d font-smooth-1 compact:pt-max-25rem-env-safe-area-inset-top-2 compact:pr-max-25rem-env-safe-area-inset-righ-af22-2 compact:pb-max-25rem-env-safe-area-inset-bott-367d-2 compact:pl-max-25rem-env-safe-area-inset-left-2">
   <main class="countdown w-min-94vw-92vmin max-w-strip flex flex-col gap-2-05vmin p-2-80vmin bg-panel border-1px-solid-var-panel-border rounded-4-20vmin shadow-shadow compact:gap-35rem compact:p-4rem compact:rounded-95rem-2" aria-label="Countdown to midnight">
@@ -64,7 +65,12 @@
     <noscript><p class="note m-0 color-muted-12 text-max-12px-2-54vmin leading-strip text-center compact:display-none-2">JavaScript is off. This countdown needs JavaScript to work.</p></noscript>
   </main>
 
-  <footer class="privacy-foot m-0 color-muted-12 text-max-12px-2-54vmin leading-strip text-center compact:display-none-2 print:display-none"><a href="https://jao.life/" class="text-muted underline underline-offset-15em hover-color-text focus-visible-outline-2px-solid-var-focus focus-visible-outline-offset-1 focus-visible-rounded-2rem">jao.life</a> · <a href="https://privacy.jao.life/" class="text-muted underline underline-offset-15em hover-color-text focus-visible-outline-2px-solid-var-focus focus-visible-outline-offset-1 focus-visible-rounded-2rem">Privacy policy</a></footer>
+  <footer class="site-foot compact:display-none-2 print:display-none">
+    <p>About this site: hours, minutes and seconds left until midnight on this device. No cookies, no accounts, no tracking. Works offline. Your theme choice is saved in this browser only.</p>
+    <p>Updated December 20, 2026.</p>
+    <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
+    <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="https://jao.life/updates/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
+  </footer>
 
   <script>
     (() => {
