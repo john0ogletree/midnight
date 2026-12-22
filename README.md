@@ -19,7 +19,7 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the image that
 ## Files
 
 - `index.html` — the countdown page.
-- `sw.js` — keeps the page, the shared stylesheet and the shared helper script for offline use. The cache is named `midnight-page-v11`; change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — keeps the page, the shared stylesheet and the shared helper script for offline use. The cache is named `midnight-page-v12`; change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page, which links back to `jao.life`, Updates and the privacy policy.
 - `manifest.webmanifest` — the name, colours, app icons and screenshots used when the page is added to a home screen.
 - `CNAME` — the subdomain name for GitHub Pages.
