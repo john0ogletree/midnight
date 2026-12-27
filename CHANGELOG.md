@@ -2,6 +2,12 @@
 
 Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-27
+
+### 09:50 ET
+
+- Add the work in progress notice in the countdown card under the header and in the footer, bump the cache to `midnight-page-v14` and update the README.
+
 ## 2026-12-24
 
 ### 18:20 ET
