@@ -2,26 +2,59 @@
 
 A daily countdown to midnight at [midnight.jao.life](https://midnight.jao.life).
 
-## What this is
+## In plain words
 
-Four files: `index.html`, `sw.js`, `404.html` and `manifest.webmanifest`. The countdown script sits inside the page. Its styles come from the shared stylesheet at [css.jao.life/kernel.css](https://css.jao.life/kernel.css), like the other sites, with the Midnight page styles (`.page-midnight`) as utility classes on the page elements. A service worker keeps the page, the shared stylesheet and the shared helper script in the browser, so the countdown opens and works with no network. It has no build step, no npm, no cookies, no tracking and no account. The theme choice (Auto, Light or Dark) is saved in this browser only, in local storage under `jao-theme`; it is never sent anywhere. The only requests to another site are for the stylesheet at `css.jao.life`, the helper script at `js.jao.life`, the tab icon and the app icons, and a strict content security policy allows those, inline code and the page's own worker and manifest only. The footer has an About this site note, the Updated date, a Share this page button (the phone Share menu when there is one, otherwise it copies the page link), links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme buttons that the helper script adds. The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `midnight/favicon.svg`, `midnight/icon-192.png`, `midnight/icon-512.png`, `midnight/apple-touch-icon.png` and `midnight/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
+This page shows how much time is left until midnight on your own device.
+It uses your device's time zone. It works on a watch, phone, tablet, computer, or TV.
 
-The page shows the hours, minutes and seconds left until midnight on the visitor's device, in the device's own time zone. On days when the clocks change, it follows the device clock, so it can show 23 or 25 hours. It updates every second and resets at midnight for the next day. It follows the light or dark setting of the device, unless the visitor picks Light or Dark in the footer theme switch, and scales from smartwatch screens to TVs.
+## Words used here
 
-A web manifest lets a visitor add the countdown to a phone home screen and open it full screen, with a preview of the countdown in the install prompt.
+- **Style sheet:** a file that tells web pages how to look.
+- **Helper script:** a small set of instructions that the browser runs.
+- **Service worker:** a small helper that saves copies of a page and its files in the browser for offline use.
+- **Web manifest:** a small setup file. It gives a page a name, colours, and icons, and lets a visitor add the page to a phone home screen.
+- **Tab icon:** the small picture in a browser tab. **Home-screen icons:** the pictures on a phone's main screen. **Share card:** the picture shown when a link is shared.
+- **Local storage (`localStorage`):** a small storage box inside the browser. It keeps data on this device only, not on a server.
+- **Cookie:** a small file a website can ask your browser to store so it can remember you later. **Tracking:** tools that follow what you do across sites.
+- **Install prompt:** the question a device shows when you choose to add a page to the home screen.
+- **GitHub Pages:** the service that keeps the site's files online.
+
+## What the countdown does
+
+The page shows the hours, minutes, and seconds left until midnight on the visitor's device, in the device's own time zone.
+On days when the clocks change, it follows the device clock, so it can show 23 or 25 hours.
+It updates every second and resets at midnight for the next day.
+It follows the light or dark setting of the device, unless the visitor picks Light or Dark in the footer theme switch.
+
+The web manifest lets a visitor add the countdown to a phone home screen and open it full screen. The install prompt shows a preview of the countdown.
+
+## Privacy and offline use
+
+The site sets no cookies, has no tracking, and needs no account.
+The theme choice (Auto, Light, or Dark) is saved in this browser only, in local storage under `jao-theme`. It is never sent anywhere.
+
+A service worker saves the page, the shared style sheet, and the shared helper script in the browser. The countdown then opens and works with no network.
+The only requests to another site are for the style sheet at `css.jao.life`, the helper script at `js.jao.life`, the tab icon, and the home-screen icons.
+A safety rule on the page allows only those requests, code written inside the page, and the page's own worker and web manifest.
+
+The footer has an About this site note, the updated date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
+The Share button opens the phone's Share menu when there is one. Otherwise it copies the page link.
+
+The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/midnight/`.
+The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Share card
 
 <img src="https://media.jao.life/midnight/og.png" width="520" alt="The share card for the page">
 
-This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the image that other sites show when a link to midnight.jao.life is shared.
+This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to midnight.jao.life is shared.
 
 ## Files
 
-- `index.html` — the countdown page.
-- `sw.js` — keeps the page, the shared stylesheet and the shared helper script for offline use. The page shows the work in progress notice in the countdown card under the header and in the footer. The cache is named `midnight-page-v14`; change that name when the page changes in a way the old copy must not keep.
-- `404.html` — the not-found page, which links back to `jao.life`, Updates and the privacy policy.
-- `manifest.webmanifest` — the name, colours, app icons and screenshots used when the page is added to a home screen.
-- `CNAME` — the subdomain name for GitHub Pages.
+- `index.html` — the countdown page. The countdown script sits inside the page.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v14`. Change that name when the page changes in a way the old copy must not keep.
+- `404.html` — the not-found page. It links back to `jao.life`, Updates, and the privacy policy.
+- `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
+- `CNAME` — the file that holds the site's web address for GitHub Pages.
 
-The sites have no build step and no npm.
+The site has no build step, no ready-made code packages, and no server.
