@@ -52,7 +52,7 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture th
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v14`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v15`. Change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page. It links back to `jao.life`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
