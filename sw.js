@@ -1,9 +1,9 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v15';
+const CACHE = 'midnight-page-v14';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://js.jao.life/site.js?v=2';
+const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
