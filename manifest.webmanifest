@@ -2,20 +2,20 @@
   "name": "Midnight",
   "short_name": "Midnight",
   "description": "A daily countdown to midnight. Shows the hours, minutes and seconds left today.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#050816",
   "theme_color": "#050816",
   "icons": [
     {
-      "src": "https://icon.jao.life/midnight/icon-192.png",
+      "src": "https://john0ogletree.github.io/icon/midnight/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "https://icon.jao.life/midnight/icon-512.png",
+      "src": "https://john0ogletree.github.io/icon/midnight/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -23,14 +23,14 @@
   ],
   "screenshots": [
     {
-      "src": "https://media.jao.life/midnight/screenshot-phone.png",
+      "src": "https://john0ogletree.github.io/media/midnight/screenshot-phone.png",
       "sizes": "780x1688",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "The Midnight countdown on a phone"
     },
     {
-      "src": "https://media.jao.life/midnight/screenshot-wide.png",
+      "src": "https://john0ogletree.github.io/media/midnight/screenshot-wide.png",
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",
