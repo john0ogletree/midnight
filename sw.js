@@ -1,8 +1,9 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v14';
+const CACHE = 'midnight-page-v15';
 const CSS = 'https://css.jao.life/kernel.css';
+const PAGE_CSS = 'https://css.jao.life/midnight.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html'];
 
@@ -13,7 +14,7 @@ self.addEventListener('install', (event) => {
     // Keep the shared stylesheet and the shared helper script too, so the
     // page keeps its look and theme switch offline. An opaque answer is
     // enough; a failure here does not stop the page cache.
-    for (const url of [CSS, SITE]) {
+    for (const url of [CSS, PAGE_CSS, SITE]) {
       try {
         const file = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
         if (file.ok || file.type === 'opaque') await cache.put(url, file);
@@ -38,7 +39,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
-  } else if (request.url === CSS || request.url === SITE) {
+  } else if (request.url === CSS || request.url === PAGE_CSS || request.url === SITE) {
     event.respondWith(style(request));
   }
 });

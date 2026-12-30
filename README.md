@@ -33,8 +33,8 @@ The web manifest lets a visitor add the countdown to a phone home screen and ope
 The site sets no cookies, has no tracking, and needs no account.
 The theme choice (Auto, Light, or Dark) is saved in this browser only, in local storage under `jao-theme`. It is never sent anywhere.
 
-A service worker saves the page, the shared style sheet, and the shared helper script in the browser. The countdown then opens and works with no network.
-The only requests to another site are for the style sheet at `css.jao.life`, the helper script at `js.jao.life`, the tab icon and home-screen icons, and the install screenshots when the install prompt asks for them.
+A service worker saves the page, the shared and page style sheets, and the shared helper script in the browser. The countdown then opens and works with no network.
+The only requests to another site are for the style sheets at `css.jao.life`, the helper script at `js.jao.life`, the tab icon and home-screen icons, and the install screenshots when the install prompt asks for them.
 A safety rule on the page allows only those requests, code written inside the page, and the page's own worker and web manifest.
 
 The footer has an About this site note, the updated date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
@@ -52,7 +52,7 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture th
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v14`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v15`. Change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page. It links back to `jao.life`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.

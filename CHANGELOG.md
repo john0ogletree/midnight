@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-30
 
+### 10:01 ET
+
+- Load the page style sheet `midnight.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `midnight-page-v15`.
+
 ### 09:03 ET
 
 - Restore the regular page markup, class names and cache name used with the regular style sheet, and drop the utility-only conversion fixes.
