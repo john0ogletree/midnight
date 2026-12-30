@@ -4,6 +4,10 @@ Notable changes to midnight.jao.life. Dates and times are Eastern Time (Augusta,
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Replace utility classes on the Midnight page with semantic component names and bump the saved copy to `midnight-page-v16`.
+
 ### 10:01 ET
 
 - Load the page style sheet `midnight.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `midnight-page-v15`.
