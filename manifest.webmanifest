@@ -23,14 +23,14 @@
   ],
   "screenshots": [
     {
-      "src": "https://john0ogletree.github.io/media/midnight/screenshot-phone.png",
+      "src": "https://john0ogletree.github.io/midnight-screenshot-phone/screenshot-phone.png",
       "sizes": "780x1688",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "The Midnight countdown on a phone"
     },
     {
-      "src": "https://john0ogletree.github.io/media/midnight/screenshot-wide.png",
+      "src": "https://john0ogletree.github.io/midnight-screenshot-wide/screenshot-wide.png",
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",

@@ -40,19 +40,19 @@ A safety rule on the page allows only those requests, code written inside the pa
 The footer has an About this site note, the updated date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
 The Share button opens the phone's Share menu when there is one. Otherwise it copies the page link.
 
-The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/midnight/`. The share card is in the `media` repo at `john0ogletree.github.io/media/midnight/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/midnight/`. The share card is in the `midnight-og` repo at `john0ogletree.github.io/midnight-og/og.png`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Share card
 
-<img src="https://john0ogletree.github.io/media/midnight/og.png" width="520" alt="The share card for the page">
+<img src="https://john0ogletree.github.io/midnight-og/og.png" width="520" alt="The share card for the page">
 
-This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/midnight is shared.
+This is `og.png` in the `midnight-og` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/midnight is shared.
 
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v19`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v20`. Change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page. It links back to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 
