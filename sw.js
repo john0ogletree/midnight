@@ -1,7 +1,7 @@
 // Keeps the countdown page and its shared stylesheet so it opens with no network.
 // The countdown itself needs no network.
 
-const CACHE = 'midnight-page-v18';
+const CACHE = 'midnight-page-v19';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/midnight.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';

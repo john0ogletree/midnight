@@ -37,7 +37,7 @@ A service worker saves the page, the shared and page style sheets, and the share
 The only requests to another site are for the style sheets at `john0ogletree.github.io/css`, the helper script at `john0ogletree.github.io/js`, the tab icon and home-screen icons, and the install screenshots when the install prompt asks for them.
 A safety rule on the page allows only those requests, code written inside the page, and the page's own worker and web manifest.
 
-The footer has an About this site note, the updated date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
+The footer has an About this site note, the updated date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
 The Share button opens the phone's Share menu when there is one. Otherwise it copies the page link.
 
 The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/midnight/`. The share card is in the `media` repo at `john0ogletree.github.io/media/midnight/`.
@@ -52,8 +52,8 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture th
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v18`. Change that name when the page changes in a way the old copy must not keep.
-- `404.html` — the not-found page. It links back to `jao.life`, Updates, and the privacy policy.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v19`. Change that name when the page changes in a way the old copy must not keep.
+- `404.html` — the not-found page. It links back to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 
 The site has no build step, no ready-made code packages, and no server.
