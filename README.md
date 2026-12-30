@@ -40,7 +40,7 @@ A safety rule on the page allows only those requests, code written inside the pa
 The footer has an About this site note, the updated date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons from the helper script.
 The Share button opens the phone's Share menu when there is one. Otherwise it copies the page link.
 
-The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/midnight/`.
+The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/midnight/`. The share card is in the `media` repo at `media.jao.life/midnight/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Share card
@@ -52,7 +52,7 @@ This is `midnight/og.png` in the `media` repo, 1200 × 630. It is the picture th
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v16`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v17`. Change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page. It links back to `jao.life`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
