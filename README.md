@@ -52,7 +52,7 @@ This is `og.png` in the `midnight-og` repo, 1200 × 630. It is the picture that 
 ## Files
 
 - `index.html` — the countdown page. The countdown script sits inside the page.
-- `sw.js` — the offline helper. The saved copy is named `midnight-page-v20`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `midnight-page-v21`. Change that name when the page changes in a way the old copy must not keep.
 - `404.html` — the not-found page. It links back to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 
